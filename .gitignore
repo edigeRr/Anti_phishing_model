@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.idea/
+.env
+*.pkl
+*.sqlite
+*.log
+feedback.csv

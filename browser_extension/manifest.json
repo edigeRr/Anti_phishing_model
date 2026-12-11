@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "PhishShield (Fixed)",
+  "name": "PhishShield",
   "version": "1.0",
   "permissions": [
     "activeTab",
